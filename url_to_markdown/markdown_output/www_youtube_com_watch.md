@@ -1,0 +1,5 @@
+Source: https://www.youtube.com/watch?v=6xgb3ZgtFcQ
+
+AgentX-AgentBeats Developer Platform Tutorial - YouTube[تعارف](https://www.youtube.com/about/)[پریس](https://www.youtube.com/about/press/)[کاپی رائٹ](https://www.youtube.com/about/copyright/)[ہم سے رابطہ کریں](/t/contact_us/)[تخلیق کاران](https://www.youtube.com/creators/)[تشہیر](https://www.youtube.com/ads/)[ڈیولپرز](https://developers.google.com/youtube)[شرائط](/t/terms)[رازداری](/t/privacy)[پالیسی اور تحفظ](https://www.youtube.com/about/policies/)[YouTube کے کام کرنے کا طریقہ](https://www.youtube.com/howyoutubeworks?utm_campaign=ytgen&utm_source=ythp&utm_medium=LeftNav&utm_content=txt&u=https%3A%2F%2Fwww.youtube.com%2Fhowyoutubeworks%3Futm_source%3Dythp%26utm_medium%3DLeftNav%26utm_campaign%3Dytgen)[نئی خصوصیات آزمائيں](/new)
+
+© 2026 Google LLC
